@@ -6,6 +6,7 @@ local.properties
 *.iml
 captures/
 
-# 只把 latest.apk 提交到仓库（由 CI 自动更新），历史版本留在本机
+# 只把 latest.apk 和带版本号的发布包提交到仓库（由 CI 自动更新），历史版本留在本机
 apk/*.apk
 !apk/latest.apk
+!apk/shiyongbujian-parts-*.apk
