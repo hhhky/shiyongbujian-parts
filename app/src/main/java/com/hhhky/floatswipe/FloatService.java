@@ -432,7 +432,7 @@ public class FloatService extends Service {
         channel.setShowBadge(false);
         nm.createNotificationChannel(channel);
 
-        Intent open = new Intent(this, MainActivity.class)
+        Intent open = new Intent(this, HomeActivity.class)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
         PendingIntent pi = PendingIntent.getActivity(this, 0, open,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
