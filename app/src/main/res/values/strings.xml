@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">实用部件</string>
+    <string name="accessibility_desc">用于模拟上滑手势。只有你在悬浮球中点击「开始」后，才会周期性自动上滑，不会读取或修改任何内容。</string>
+</resources>
